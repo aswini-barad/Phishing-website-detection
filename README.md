@@ -1,19 +1,7 @@
-# Phishing Website Detection
+Phishing Website Detection is a machine learning project built in Python that automatically identifies whether a URL is safe or a phishing attempt. It works by extracting key patterns from the link (like URL length, special characters, and HTTPS usage), cleaning the dataset, and training a Random Forest classifier with scikit-learn to make accurate predictions.
 
-A machine learning pipeline that detects phishing URLs by analyzing lexical and structural URL features using a Random Forest classifier.
+Tech Stack:
 
-## Features
-- **Feature Extraction:** Extracts relevant URL-based features (length, special characters, HTTPS usage, subdomains, etc.) for classification.
-- **Data Preprocessing:** Cleans and prepares raw URL datasets for model training.
-- **ML Classification:** Trains and evaluates a **Random Forest** classifier to distinguish legitimate websites from phishing sites.
+Language: Python
 
-## Tech Stack
-- **Language:** Python
-- **Libraries:** Scikit-learn, Pandas, NumPy
-
-## Getting Started
-
-1. **Clone the repository**
-   ```bash
-   git clone <your-repo-url>
-   cd <project-folder>
+Libraries: Scikit-learn, Pandas, NumPy
